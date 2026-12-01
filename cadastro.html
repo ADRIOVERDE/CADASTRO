@@ -112,6 +112,11 @@
         <button type="button" data-v="reconciliado" onclick="setCategoria(this)">Reconciliação</button>
         <button type="button" data-v="novo_membro" onclick="setCategoria(this)">Veio de outra igreja</button>
       </div>
+      <div id="wrapAceitouJesus" class="conditional" style="display:none">
+        <label for="dataAceitouJesus">Data em que aceitou Jesus *</label>
+        <input type="date" id="dataAceitouJesus" min="1900-01-01" required>
+        <small style="display:block;margin-top:5px;color:var(--muted)">Este registro é solicitado somente para novo convertido.</small>
+      </div>
       <div id="wrapComum" style="display:none">
         <div class="field-row-2">
           <div>
@@ -210,6 +215,11 @@ document.getElementById('email').addEventListener('blur',function(){ this.value=
 var birthDateInput=document.getElementById('dataNascimento');
 var localToday=new Date();
 birthDateInput.max=[localToday.getFullYear(),String(localToday.getMonth()+1).padStart(2,'0'),String(localToday.getDate()).padStart(2,'0')].join('-');
+var decisionDateInput=document.getElementById('dataAceitouJesus');
+function localDateValue(date){
+  return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+}
+decisionDateInput.max=localDateValue(localToday);
 function toggleConjugeCampo(){
   var estadoCivil = document.getElementById('estadoCivil').value;
   var wrap = document.getElementById('wrapConjuge');
@@ -223,6 +233,13 @@ function setCategoria(btn){
   btn.classList.add('active');
   categoriaAtual = btn.dataset.v;
   document.getElementById('wrapComum').style.display = 'block';
+  var wrapAceitouJesus=document.getElementById('wrapAceitouJesus');
+  var decisionDateInput=document.getElementById('dataAceitouJesus');
+  var isNewConvert=categoriaAtual==='convertido';
+  wrapAceitouJesus.style.display=isNewConvert?'block':'none';
+  decisionDateInput.required=isNewConvert;
+  if(isNewConvert&&!decisionDateInput.value)decisionDateInput.value=localDateValue(new Date());
+  if(!isNewConvert)decisionDateInput.value='';
   var wrapReconciliado = document.getElementById('wrapReconciliado');
   if(wrapReconciliado) wrapReconciliado.style.display = categoriaAtual === 'reconciliado' ? 'block' : 'none';
   document.getElementById('wrapNovoMembro').style.display = categoriaAtual === 'novo_membro' ? 'block' : 'none';
@@ -298,6 +315,9 @@ async function enviar(){
   var dataNascimento = document.getElementById('dataNascimento').value;
   if(!dataNascimento){ showToast('Preencha a data de nascimento.'); return; }
   if(!isValidBirthDate(dataNascimento)){ showToast('Confira a data de nascimento: ela deve ser válida e não futura.'); return; }
+  var dataAceitouJesus=categoriaAtual==='convertido'?document.getElementById('dataAceitouJesus').value:'';
+  if(categoriaAtual==='convertido'&&!dataAceitouJesus){showToast('Informe a data em que aceitou Jesus.');return;}
+  if(dataAceitouJesus&&!isValidBirthDate(dataAceitouJesus)){showToast('Confira a data em que aceitou Jesus: ela deve ser válida e não futura.');return;}
   var estadoCivil = document.getElementById('estadoCivil').value;
   if(!estadoCivil){ showToast('Selecione o estado civil.'); return; }
   var nomeConjuge = document.getElementById('nomeConjuge').value.trim();
@@ -335,6 +355,7 @@ async function enviar(){
     congregacao: congregacao,
     bairro: bairro,
     dataNascimento: dataNascimento,
+    dataAceitouJesus: dataAceitouJesus,
     estadoCivil: estadoCivil,
     nomeConjuge: nomeConjuge,
     igrejaAnterior: document.getElementById('igrejaAnterior').value.trim(),
@@ -357,7 +378,7 @@ async function enviar(){
   submitButton.innerHTML='<i class="ti ti-send"></i>Enviar cadastro';
 }
 function novoCadastro(){
-  var ids = ['nome','telefone','email','bairro','dataNascimento','igrejaAnterior','funcaoMinisterial','notas','nomeCadastrador'];
+  var ids = ['nome','telefone','email','bairro','dataNascimento','dataAceitouJesus','igrejaAnterior','funcaoMinisterial','notas','nomeCadastrador'];
   ids.forEach(function(id){ document.getElementById(id).value = ''; });
   document.getElementById('congregacao').value = '';
   document.getElementById('estadoCivil').value = '';

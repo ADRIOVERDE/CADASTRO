@@ -1091,6 +1091,40 @@ button.block {
   letter-spacing: 0.07em;
 }
 
+.decision-date-editor {
+  padding: 14px;
+  border: 1px solid #dceee5;
+  border-radius: 12px;
+  background: #f7fcf8;
+}
+
+.decision-date-editor h4 {
+  color: var(--green-dark);
+}
+
+.decision-date-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.decision-date-field input {
+  min-width: 0;
+  flex: 1;
+}
+
+.decision-date-field button {
+  flex-shrink: 0;
+}
+
+.decision-date-editor > small {
+  display: block;
+  margin-top: 7px;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.4;
+}
+
 .api-status {
   text-align: center;
   padding: 11px;

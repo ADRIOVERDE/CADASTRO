@@ -36,7 +36,7 @@
     padding:20px 24px;color:#fff;box-shadow:0 8px 24px rgba(7,28,56,.35);position:relative;z-index:20;
     border-bottom:1px solid rgba(255,255,255,.12);
   }
-  .topbar-inner{max-width:1080px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
+  .topbar-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap;}
   .topbar img{width:42px;height:42px;border-radius:13px;box-shadow:0 4px 14px rgba(0,0,0,.25);background:rgba(255,255,255,.08);padding:4px;}
   .topbar h1{font-size:17.5px;margin:0;font-weight:800;color:#ffffff;letter-spacing:.01em;}
   .topbar .sub{font-size:12px;color:#e7f3ff;margin:2px 0 0;opacity:0.96;}
@@ -51,7 +51,7 @@
   .btn-ghost:hover{background:rgba(255,255,255,.14);}
 
   /* ===== Busca global ===== */
-  .search-wrap{position:relative;max-width:1080px;margin:16px auto 0;padding:0 24px;}
+  .search-wrap{position:relative;max-width:1320px;margin:16px auto 0;padding:0 28px;}
   .search-box{position:relative;}
   .search-box i{position:absolute;left:15px;top:50%;transform:translateY(-50%);color:var(--muted-soft);font-size:16px;}
   .search-box input{padding-left:40px;background:#fff;box-shadow:var(--shadow-xs);}
@@ -65,9 +65,9 @@
   .search-item .info small{display:block;font-size:11px;color:var(--muted);}
   .search-empty{padding:16px;text-align:center;font-size:12.5px;color:var(--muted);}
 
-  .container{max-width:1080px;margin:0 auto;padding:20px 24px 64px;}
+  .container{max-width:1320px;margin:0 auto;padding:28px 28px 72px;}
 
-  .screen-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px auto 0;max-width:1080px;padding:0 24px;}
+  .screen-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px auto 0;max-width:1320px;padding:0 28px;}
   .screen-tab{padding:10px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);color:var(--muted);box-shadow:var(--shadow-xs);}
   .screen-tab.active{background:var(--blue-600);color:#fff;border-color:var(--blue-600);box-shadow:0 8px 18px rgba(11,79,168,.22);}
   .screen-panel{display:none;}
@@ -157,6 +157,191 @@
   .attendance-stage-icon.ember{background:var(--ember-100);color:var(--ember-dark);}
   .attendance-stage-icon.green{background:var(--green-100);color:var(--green);}
   .person-directory-stage.green{background:var(--green-100);color:var(--green-dark);}
+
+  /* ===== Visão gerencial ===== */
+  .executive-title h2{font-size:28px;letter-spacing:-.04em;}
+  .executive-title .eyebrow{font-size:10px;letter-spacing:.13em;margin-bottom:6px;}
+  .dashboard-caption{margin:6px 0 0;color:var(--muted);font-size:13px;}
+  .executive-controls{display:flex;align-items:center;gap:14px;}
+  .updated-label{color:var(--muted);font-size:11px;white-space:nowrap;}
+  .period-controls{display:flex;flex-direction:column;align-items:flex-end;gap:8px;}
+  .period-toggle button{padding:8px 14px;font-size:12px;}
+  .custom-period-controls{display:flex;align-items:center;justify-content:flex-end;gap:7px;}
+  .custom-period-controls label{display:flex;align-items:center;gap:5px;margin:0;color:var(--muted);font-size:10px;font-weight:700;}
+  .custom-period-controls input{width:128px;height:34px;padding:5px 7px;border-radius:9px;font-size:11px;}
+  .custom-period-controls button{height:34px;padding:6px 11px;font-size:11px;}
+  .custom-period-controls.is-active button{border-color:var(--blue-400);background:var(--blue-50);color:var(--blue-700);}
+  .stats-grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin:24px 0 18px;}
+  .stat-card{position:relative;min-height:132px;padding:18px;gap:12px;border-radius:18px;overflow:hidden;}
+  .stat-card::after{content:'';position:absolute;right:-20px;bottom:-28px;width:92px;height:92px;border-radius:50%;background:var(--blue-50);opacity:.68;}
+  .stat-icon{width:38px;height:38px;border-radius:12px;position:relative;z-index:1;}
+  .stat-meta{position:relative;z-index:1;}
+  .stat-meta > span{font-size:11px;line-height:1.35;min-height:30px;}
+  .stat-meta strong{font-size:28px;margin:4px 0 7px;}
+  .stat-trend{font-size:10px;line-height:1.35;white-space:normal;}
+  .entry-type-section{margin:0 0 20px;}
+  .entry-type-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:0 2px 10px;}
+  .entry-type-heading h3{margin:0;font-size:14px;letter-spacing:-.02em;}
+  .entry-type-heading>span{color:var(--muted);font-size:10px;}
+  .entry-type-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;}
+  .entry-type-card{position:relative;display:grid;grid-template-columns:38px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:2px 10px;min-height:84px;padding:13px 15px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-xs);text-align:left;}
+  .entry-type-card:hover{border-color:var(--blue-100);background:#fff;box-shadow:var(--shadow-sm);transform:translateY(-1px);}
+  .entry-type-icon{grid-row:1/3;width:38px;height:38px;display:grid;place-items:center;border-radius:12px;background:var(--blue-100);color:var(--blue-600);font-size:18px;}
+  .entry-type-icon.ember{background:var(--ember-100);color:var(--ember-dark);}
+  .entry-type-icon.green{background:var(--green-100);color:var(--green-dark);}
+  .entry-type-icon svg{display:block;width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;}
+  .entry-type-name{overflow:hidden;color:var(--ink-soft);font-size:11px;font-weight:700;text-overflow:ellipsis;white-space:nowrap;}
+  .entry-type-count{grid-column:3;grid-row:1/3;font-family:'Sora',sans-serif;font-size:23px;font-weight:800;}
+  .entry-type-share{grid-column:2;color:var(--muted);font-size:9.5px;}
+  .manager-grid{display:grid;gap:16px;margin-bottom:16px;}
+  .manager-grid-primary{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);}
+  .manager-grid-secondary,.manager-grid-tertiary{grid-template-columns:repeat(2,minmax(0,1fr));}
+  .manager-panel{padding:22px;border-radius:18px;min-width:0;box-shadow:0 6px 20px rgba(15,35,64,.035);}
+  .manager-panel-head{align-items:center;margin-bottom:18px;}
+  .manager-panel-head h3{font-size:15px;letter-spacing:-.02em;}
+  .panel-kicker{margin:0 0 5px;color:var(--muted-soft);font-size:9px;font-weight:800;letter-spacing:.12em;}
+  .panel-context{color:var(--muted);font-size:10px;white-space:nowrap;}
+  .trend-summary{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:2px 0 8px;}
+  .trend-summary strong{font-family:'Sora',sans-serif;font-size:30px;letter-spacing:-.04em;}
+  .trend-summary>span:nth-child(2){font-size:11px;color:var(--muted);}
+  .trend-comparison{margin-left:auto;padding:5px 9px;border-radius:999px;background:var(--blue-50);color:var(--blue-600);font-size:10px;font-weight:700;}
+  .trend-comparison.positive{background:var(--green-100);color:var(--green-dark);}
+  .trend-comparison.negative{background:#FDEAEA;color:#C0392B;}
+  .decision-date-summary{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:10px;margin:9px 0 4px;padding:10px 12px;border:1px solid #dceee5;border-radius:12px;background:#f5fbf7;color:var(--ink);text-align:left;}
+  .decision-date-summary:hover{background:#edf8f1;border-color:#c4e4d1;}
+  .decision-date-icon{width:30px;height:30px;flex-shrink:0;display:grid;place-items:center;border-radius:9px;background:var(--green-100);color:var(--green-dark);font-size:16px;}
+  .decision-date-copy{flex:1;min-width:0;}
+  .decision-date-copy strong{display:block;font-family:'Sora',sans-serif;font-size:17px;line-height:1.1;}
+  .decision-date-copy small{display:block;margin-top:3px;color:var(--muted);font-size:10px;line-height:1.35;}
+  .decision-date-link{display:inline-flex;align-items:center;gap:4px;color:var(--green-dark);font-size:10px;font-weight:700;white-space:nowrap;}
+  .trend-chart{width:100%;height:220px;overflow:hidden;}
+  .trend-chart svg{display:block;width:100%;height:100%;overflow:visible;}
+  .trend-chart-wide{overflow-x:auto;overflow-y:hidden;}
+  .trend-chart-wide svg{width:var(--trend-chart-width);max-width:none;}
+  .trend-gridline{stroke:#edf2f7;stroke-width:1;}
+  .trend-axis-label{fill:var(--muted-soft);font:10px Inter,sans-serif;}
+  .trend-value-label{fill:var(--ink-soft);font:700 10px Inter,sans-serif;}
+  .trend-bar{fill:#4d9df5;rx:5;transition:opacity .15s ease;}
+  .trend-bar:hover{opacity:.72;}
+  .trend-empty{height:100%;display:grid;place-items:center;color:var(--muted);font-size:12px;}
+  .stage-analysis-list{display:flex;flex-direction:column;gap:12px;}
+  .stage-analysis-row{display:grid;grid-template-columns:minmax(120px,1.2fr) minmax(80px,1fr) 32px;align-items:center;gap:10px;cursor:pointer;}
+  .stage-analysis-name{overflow:hidden;color:var(--ink-soft);font-size:11px;font-weight:600;text-overflow:ellipsis;white-space:nowrap;}
+  .stage-analysis-track{height:8px;overflow:hidden;border-radius:999px;background:#eff4f9;}
+  .stage-analysis-fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#2c82e0,#69b2ff);}
+  .stage-analysis-fill.ember{background:linear-gradient(90deg,var(--ember-dark),var(--ember));}
+  .stage-analysis-fill.green{background:linear-gradient(90deg,var(--green-dark),var(--green));}
+  .stage-analysis-value{text-align:right;font-family:'Sora',sans-serif;font-size:12px;font-weight:800;}
+  .stage-analysis-share{grid-column:1/-1;margin-top:-8px;color:var(--muted-soft);font-size:9px;}
+  .stage-analysis-tenure{grid-column:1/-1;margin-top:-7px;color:var(--muted);font-size:9px;}
+  .stage-card .stage-duration{display:flex;align-items:center;gap:5px;margin:9px 0 0;padding-top:8px;border-top:1px solid var(--line-soft);color:var(--muted);font-size:10px;line-height:1.35;}
+  .stage-card .stage-duration i{color:var(--blue-500);font-size:13px;}
+  .stage-card .stage-duration strong{color:var(--ink-soft);font-weight:700;}
+  .stage-list-item .stage-time{display:inline-flex;align-items:center;gap:4px;margin-top:3px;color:var(--blue-600);font-size:10px;font-weight:700;}
+  .stage-list-item .stage-time i{font-size:11px;}
+  .subfunnel-col-head .duration-summary{display:block;margin-top:4px;color:var(--muted);font-size:10px;}
+  .attention-total{min-width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:#fff3e8;color:#bd5b20;font-family:'Sora',sans-serif;font-size:12px;font-weight:800;}
+  .management-insights{display:flex;flex-direction:column;gap:8px;}
+  .management-insight{display:flex;align-items:center;gap:11px;padding:11px 12px;border:1px solid var(--line-soft);border-radius:12px;background:#fbfdff;cursor:pointer;}
+  .management-insight:hover{border-color:var(--blue-100);background:var(--blue-50);}
+  .insight-indicator{width:8px;height:8px;flex-shrink:0;border-radius:50%;background:var(--ember);box-shadow:0 0 0 4px #fff3e8;}
+  .insight-indicator.info{background:var(--blue-500);box-shadow:0 0 0 4px var(--blue-50);}
+  .insight-indicator.good{background:var(--green);box-shadow:0 0 0 4px var(--green-100);}
+  .management-insight .insight-copy{flex:1;min-width:0;}
+  .management-insight strong{display:block;color:var(--ink);font-size:11px;}
+  .management-insight small{display:block;margin-top:3px;color:var(--muted);font-size:10px;line-height:1.4;}
+  .management-insight .insight-count{font-family:'Sora',sans-serif;font-size:16px;font-weight:800;}
+  .ranking-list{display:flex;flex-direction:column;gap:11px;}
+  .ranking-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(80px,1.15fr) 34px;align-items:center;gap:10px;}
+  .ranking-name{overflow:hidden;color:var(--ink-soft);font-size:11px;font-weight:600;text-overflow:ellipsis;white-space:nowrap;}
+  .ranking-track{height:8px;overflow:hidden;border-radius:999px;background:#eff4f9;}
+  .ranking-fill{height:100%;border-radius:inherit;background:linear-gradient(90deg,#146cbb,#49a2f5);}
+  .ranking-count{text-align:right;font-family:'Sora',sans-serif;font-size:12px;font-weight:800;}
+  .ranking-foot{margin:14px 0 0;color:var(--muted-soft);font-size:10px;}
+  .manager-grid-tertiary .manager-panel{min-height:260px;}
+  .manager-grid-tertiary .new-registrations{margin:0;padding:0;border:0;box-shadow:none;background:transparent;}
+  .manager-grid-tertiary .new-registrations-head{display:none;}
+  .manager-grid-tertiary .new-registration-list{grid-template-columns:1fr;gap:7px;}
+  .manager-grid-tertiary .new-registration{padding:8px 10px;background:#fbfdff;}
+  .manager-grid-tertiary .activity-list{max-height:335px;}
+  /* ===== Diretório de pessoas ===== */
+  .people-page-header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin:2px 0 22px;}
+  .people-page-header h2{margin:0;font-size:27px;letter-spacing:-.04em;}
+  .people-page-header .eyebrow{margin-bottom:6px;}
+  .people-page-header>div:first-child>p:last-child{margin:6px 0 0;color:var(--muted);font-size:12px;}
+  .people-header-actions{display:flex;align-items:center;gap:8px;flex-shrink:0;}
+  .people-header-actions button{height:40px;padding:8px 12px;font-size:11.5px;}
+  .people-overview-strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:16px;}
+  .people-overview-item{display:flex;align-items:center;gap:10px;min-width:0;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:#fff;}
+  .people-overview-dot{width:9px;height:9px;flex-shrink:0;border-radius:50%;background:var(--blue-500);box-shadow:0 0 0 4px var(--blue-50);}
+  .people-overview-dot.blue{background:var(--blue-500);box-shadow:0 0 0 4px var(--blue-50);}
+  .people-overview-dot.green{background:var(--green);box-shadow:0 0 0 4px var(--green-100);}
+  .people-overview-dot.ember{background:var(--ember);box-shadow:0 0 0 4px var(--ember-100);}
+  .people-overview-copy{min-width:0;flex:1;}
+  .people-overview-copy span{display:block;overflow:hidden;color:var(--muted);font-size:10px;text-overflow:ellipsis;white-space:nowrap;}
+  .people-overview-copy strong{display:block;margin-top:3px;color:var(--ink);font-family:'Sora',sans-serif;font-size:18px;line-height:1.1;}
+  .people-toolbar{display:grid;grid-template-columns:minmax(220px,1.8fr) repeat(3,minmax(145px,1fr));gap:9px;padding:12px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--shadow-xs);}
+  .people-search{position:relative;display:flex;align-items:center;min-width:0;}
+  .people-search>i{position:absolute;left:12px;color:var(--muted-soft);font-size:16px;pointer-events:none;}
+  .people-search input{height:40px;padding:8px 38px 8px 36px;border-radius:10px;font-size:12px;}
+  .people-search input::-webkit-search-cancel-button{display:none;}
+  .people-search-clear{position:absolute;right:7px;width:27px;height:27px;padding:0;border-radius:8px;background:var(--bg);color:var(--muted);font-size:18px;line-height:1;}
+  .people-toolbar select{height:40px;min-width:0;padding:7px 9px;border-radius:10px;font-size:11px;}
+  .people-results-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:18px 2px 10px;}
+  .people-results-heading strong{font-size:12px;}
+  .people-total{padding:5px 9px;border-radius:999px;background:var(--blue-50);color:var(--blue-600);font-size:10px;font-weight:700;}
+  .people-directory{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
+  .person-directory-card{position:relative;display:grid;grid-template-columns:44px minmax(0,1fr) auto;grid-template-rows:auto auto;align-items:center;gap:5px 11px;min-width:0;padding:13px;border:1px solid var(--line);border-radius:15px;background:#fff;text-align:left;cursor:pointer;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;}
+  .person-directory-card:hover{transform:translateY(-1px);border-color:#b8d8f6;box-shadow:0 8px 20px rgba(15,35,64,.07);}
+  .person-directory-card>.avatar{grid-row:1/3;}
+  .person-directory-card .info{grid-column:2;grid-row:1;min-width:0;}
+  .person-directory-card .info strong{display:block;overflow:hidden;color:var(--ink);font-size:12px;text-overflow:ellipsis;white-space:nowrap;}
+  .person-directory-card .info small{display:block;overflow:hidden;margin-top:4px;color:var(--muted);font-size:10px;text-overflow:ellipsis;white-space:nowrap;}
+  .person-directory-meta{grid-column:2;grid-row:2;display:flex;align-items:center;gap:6px;min-width:0;overflow:hidden;}
+  .person-directory-origin{min-width:0;overflow:hidden;color:var(--muted-soft);font-size:9px;text-overflow:ellipsis;white-space:nowrap;}
+  .person-directory-meta .person-directory-origin{flex:0 1 auto;}
+  .person-directory-meta .person-directory-origin:first-child{flex:0 1 auto;}
+  .person-directory-meta .person-directory-origin:nth-child(2){flex:1 1 auto;}
+  .person-directory-meta .person-directory-origin:nth-child(3){flex:0 1 auto;}
+  .people-pending-badge{flex-shrink:0;padding:3px 6px;border-radius:999px;background:#fff2df;color:#a75a13;font-size:8px;font-weight:800;}
+  .person-directory-stage{grid-column:3;grid-row:1;max-width:145px;overflow:hidden;padding:5px 8px;border-radius:999px;background:var(--blue-50);color:var(--blue-600);font-size:9px;font-weight:700;text-overflow:ellipsis;white-space:nowrap;}
+  .person-directory-stage.ember{background:var(--ember-100);color:var(--ember-dark);}
+  .person-directory-stage.green{background:var(--green-100);color:var(--green-dark);}
+  .person-directory-arrow{grid-column:3;grid-row:2;justify-self:end;color:var(--muted-soft);font-size:14px;}
+  .people-empty{grid-column:1/-1;display:grid;justify-items:center;gap:7px;padding:42px 16px;border:1px dashed var(--line);border-radius:16px;background:#fff;color:var(--muted);font-size:12px;text-align:center;}
+  .people-empty i{color:var(--blue-400);font-size:23px;}
+  .text-action{padding:5px 0;background:transparent;color:var(--blue-600);font-size:11px;}
+  .text-action:hover{background:transparent;color:var(--blue-700);}
+  .live-indicator{display:inline-flex;align-items:center;gap:6px;color:var(--green-dark);font-size:10px;font-weight:700;white-space:nowrap;}
+  .live-indicator i{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 3px var(--green-100);}
+  .operational-links{margin-top:20px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.7);}
+  .operational-links summary{display:flex;align-items:center;gap:12px;padding:15px 18px;color:var(--ink-soft);font-size:12px;font-weight:700;cursor:pointer;list-style:none;}
+  .operational-links summary::-webkit-details-marker{display:none;}
+  .operational-links summary::after{content:'＋';margin-left:auto;color:var(--blue-600);font-size:16px;}
+  .operational-links[open] summary::after{content:'−';}
+  .operational-links summary span{color:var(--muted);font-size:10px;font-weight:500;}
+  .operational-links .link-cards{padding:0 14px 14px;margin:0;}
+  .operational-links .link-card{padding:12px;}
+  .operational-links .link-card .ic{width:34px;height:34px;}
+  .link-actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;}
+  .link-actions button{padding:7px 9px;font-size:11px;}
+  .empty-manager-state{padding:18px 10px;color:var(--muted);font-size:11px;text-align:center;}
+  .management-query-modal{max-width:620px;}
+  .management-query-modal .modal-head{align-items:flex-start;}
+  .management-query-modal .modal-head h2{margin:0;font-size:18px;}
+  .management-query-description{margin:10px 0 14px;color:var(--muted);font-size:12px;line-height:1.5;}
+  .management-query-results{display:flex;flex-direction:column;gap:7px;max-height:58vh;overflow-y:auto;}
+  .management-query-person{width:100%;display:flex;align-items:center;justify-content:flex-start;gap:10px;padding:9px 10px;border:1px solid var(--line-soft);background:#fbfdff;text-align:left;}
+  .management-query-person:hover{background:var(--blue-50);border-color:var(--blue-100);}
+  .management-query-person>span{flex:1;min-width:0;}
+  .management-query-person strong,.management-query-person small{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+  .management-query-person strong{font-size:12px;}
+  .management-query-person small{margin-top:3px;color:var(--muted);font-size:10px;}
+  .management-query-person>i{color:var(--muted-soft);}
+  @media(max-width:1120px){.stats-grid{grid-template-columns:repeat(3,minmax(0,1fr));}.entry-type-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.container{padding-right:22px;padding-left:22px;}}
+  @media(max-width:900px){.people-toolbar{grid-template-columns:minmax(200px,1.5fr) repeat(2,minmax(135px,1fr));}.people-search{grid-column:1/-1;}}
+  @media(max-width:760px){.container{padding:22px 16px 48px;}.search-wrap,.screen-tabs{padding-right:16px;padding-left:16px;}.dashboard-header{align-items:flex-start;}.executive-title h2{font-size:24px;}.executive-controls{width:100%;align-items:flex-start;justify-content:space-between;flex-wrap:wrap;}.period-controls{width:100%;align-items:stretch;}.period-toggle{align-self:flex-end;}.custom-period-controls{justify-content:flex-start;flex-wrap:wrap;}.manager-grid-primary,.manager-grid-secondary,.manager-grid-tertiary{grid-template-columns:1fr;}.manager-panel{padding:18px;}.trend-chart{height:190px;}.stage-analysis-row{grid-template-columns:minmax(105px,1.1fr) minmax(70px,1fr) 28px;gap:8px;}.operational-links summary{flex-wrap:wrap;gap:5px 10px;}.operational-links summary span{width:100%;}.people-page-header{align-items:flex-start;flex-direction:column;}.people-header-actions{width:100%;}.people-header-actions button{flex:1;}.people-overview-strip{grid-template-columns:repeat(2,minmax(0,1fr));}.people-toolbar{grid-template-columns:repeat(2,minmax(0,1fr));}.people-search{grid-column:1/-1;}.people-toolbar select{width:100%;}.people-directory{grid-template-columns:1fr;}}
+  @media(max-width:480px){.stats-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;}.entry-type-grid{grid-template-columns:1fr 1fr;gap:8px;}.entry-type-card{grid-template-columns:32px minmax(0,1fr) auto;gap:2px 7px;min-height:76px;padding:10px;}.entry-type-icon{width:32px;height:32px;border-radius:10px;font-size:16px;}.entry-type-count{font-size:20px;}.entry-type-name{font-size:10px;}.entry-type-share{font-size:9px;}.stat-card{min-height:120px;padding:13px;display:block;}.stat-icon{margin-bottom:10px;}.stat-meta > span{min-height:0;}.stat-meta strong{font-size:24px;}.executive-controls{align-items:flex-start;flex-direction:column;gap:9px;}.period-toggle{width:100%;justify-content:space-between;}.period-toggle button{flex:1;padding:8px 6px;}.trend-comparison{margin-left:0;}.ranking-row{grid-template-columns:minmax(90px,1fr) minmax(55px,.9fr) 28px;gap:7px;}.manager-grid-tertiary .manager-panel{min-height:0;}}
 </style>
 </head>
 <body>
@@ -216,61 +401,107 @@
 
 <div class="container">
   <div id="screen-overview" class="screen-panel active">
-    <div class="link-cards">
-      <div class="link-card">
-        <div class="ic" style="background:var(--ember-100);color:var(--ember-dark)"><i class="ti ti-forms"></i></div>
-        <div class="txt">
-          <strong>Link da equipe (recepção/departamentos)</strong>
-          <p>Quem atende preenche por quem chegou — cai direto na etapa certa.</p>
-          <div class="link-url" id="teamLink"></div>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
-          <button class="btn-outline" onclick="openLink('teamLink')"><i class="ti ti-external-link"></i>Abrir</button>
-          <button class="btn-outline" onclick="copyLink('teamLink')"><i class="ti ti-copy"></i>Copiar</button>
-        </div>
-      </div>
-      <div class="link-card">
-        <div class="ic" style="background:var(--blue-100);color:var(--blue-600)"><i class="ti ti-qrcode"></i></div>
-        <div class="txt">
-          <strong>Link do visitante (QR code)</strong>
-          <p>Auto-preenchimento — coloque no cartãozinho de visitante.</p>
-          <div class="link-url" id="visitorLink"></div>
-        </div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;">
-          <button class="btn-outline" onclick="openLink('visitorLink')"><i class="ti ti-external-link"></i>Abrir</button>
-          <button class="btn-outline" onclick="copyLink('visitorLink')"><i class="ti ti-copy"></i>Copiar</button>
-        </div>
-      </div>
-    </div>
-
     <div class="dashboard-shell">
       <div class="dashboard-header">
-        <div>
-          <p class="eyebrow">Visão geral</p>
-          <h2>Dashboard de recepção</h2>
+        <div class="executive-title">
+          <p class="eyebrow">CENTRAL DE GESTÃO · AD RIO VERDE</p>
+          <h2>Visão gerencial</h2>
+          <p class="dashboard-caption">Acompanhe entradas, jornada, pontos de atenção e desempenho das congregações.</p>
         </div>
-        <div class="period-toggle" id="periodToggle">
-          <button class="active" data-d="7" onclick="setStatPeriod(7)">7 dias</button>
-          <button data-d="30" onclick="setStatPeriod(30)">30 dias</button>
+        <div class="executive-controls">
+          <span class="updated-label" id="dashboardUpdated"></span>
+          <div class="period-controls">
+            <div class="period-toggle" id="periodToggle" aria-label="Períodos rápidos">
+              <button data-d="7" onclick="setStatPeriod(7)">7 dias</button>
+              <button class="active" data-d="30" onclick="setStatPeriod(30)">30 dias</button>
+              <button data-d="90" onclick="setStatPeriod(90)">90 dias</button>
+            </div>
+            <div class="custom-period-controls" id="customPeriodControls" aria-label="Escolher período personalizado">
+              <label>De <input type="date" id="customPeriodStart"></label>
+              <label>Até <input type="date" id="customPeriodEnd"></label>
+              <button class="btn-outline" type="button" onclick="applyCustomPeriod()">Aplicar</button>
+            </div>
+          </div>
         </div>
       </div>
-      <div class="new-registrations" id="newRegistrations"></div>
       <div class="stats-grid" id="dashboardStats"></div>
-      <div class="dashboard-grid">
-        <div class="panel">
-          <div class="panel-head"><h3>Distribuição da jornada</h3></div>
-          <div class="donut-wrap"><div id="donutChart"></div><div class="donut-center"><strong id="donutPct">0%</strong><span>conversão</span></div></div>
-          <div class="donut-legend" id="donutLegend"></div>
+      <section class="entry-type-section" aria-labelledby="entryTypeTitle">
+        <div class="entry-type-heading">
+          <div><p class="panel-kicker">PERFIS DE ENTRADA</p><h3 id="entryTypeTitle">Cadastros por tipo de entrada</h3></div>
+          <span id="entryTypeBaseLabel"></span>
         </div>
-        <div class="panel">
-          <div class="panel-head"><h3>Fluxo por etapa</h3><span class="mini-pill">Em andamento</span></div>
-          <div class="funnel-list" id="funnelList"></div>
-        </div>
-        <div class="panel">
-          <div class="panel-head"><h3>Atividade recente</h3><span class="mini-pill green">Ao vivo</span></div>
-          <div class="activity-list" id="activityList"></div>
-        </div>
+        <div class="entry-type-grid" id="entryTypeStats"></div>
+      </section>
+      <div class="manager-grid manager-grid-primary">
+        <section class="panel manager-panel trend-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">AQUISIÇÃO</p><h3>Novos cadastros no período</h3></div>
+            <span class="panel-context" id="trendPeriodLabel"></span>
+          </div>
+          <div class="trend-summary"><strong id="trendTotal">0</strong><span>pessoas cadastradas</span><span class="trend-comparison" id="trendComparison"></span></div>
+          <button class="decision-date-summary" type="button" onclick="openManagementQuery('accepted-jesus')">
+            <span class="decision-date-icon"><i class="ti ti-heart-handshake"></i></span>
+            <span class="decision-date-copy"><strong id="acceptedJesusTotal">0</strong><small>novos convertidos que aceitaram Jesus no período</small></span>
+            <span class="decision-date-link">Ver lista <i class="ti ti-arrow-right"></i></span>
+          </button>
+          <div class="trend-chart" id="trendChart" aria-label="Gráfico de novos cadastros"></div>
+        </section>
+        <section class="panel manager-panel stage-analysis-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">JORNADA</p><h3>Distribuição por etapa</h3></div>
+            <span class="panel-context" id="stageBaseLabel"></span>
+          </div>
+          <div class="stage-analysis-list" id="stageAnalysis"></div>
+        </section>
       </div>
+      <div class="manager-grid manager-grid-secondary">
+        <section class="panel manager-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">AÇÃO DA EQUIPE</p><h3>Fila de atenção</h3></div>
+            <span class="attention-total" id="attentionTotal">0</span>
+          </div>
+          <div class="management-insights" id="managementInsights"></div>
+        </section>
+        <section class="panel manager-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">UNIDADES</p><h3>Desempenho por congregação</h3></div>
+            <span class="panel-context">novos no período</span>
+          </div>
+          <div class="congregation-ranking" id="congregationRanking"></div>
+        </section>
+      </div>
+      <div class="manager-grid manager-grid-tertiary">
+        <section class="panel manager-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">RECENTES</p><h3>Novos cadastros</h3></div>
+            <span class="panel-context" id="newRegistrationsPeriod"></span>
+            <button class="text-action" onclick="setView('people')">Ver pessoas <i class="ti ti-arrow-right"></i></button>
+          </div>
+          <div class="new-registrations" id="newRegistrations"></div>
+        </section>
+        <section class="panel manager-panel">
+          <div class="panel-head manager-panel-head">
+            <div><p class="panel-kicker">MOVIMENTAÇÃO</p><h3>Atividade recente</h3></div>
+            <span class="live-indicator"><i></i> Atualizado agora</span>
+          </div>
+          <div class="activity-list" id="activityList"></div>
+        </section>
+      </div>
+      <details class="operational-links">
+        <summary>Atalhos operacionais <span>Links de cadastro da equipe e visitantes</span></summary>
+        <div class="link-cards">
+          <div class="link-card">
+            <div class="ic" style="background:var(--ember-100);color:var(--ember-dark)"><i class="ti ti-forms"></i></div>
+            <div class="txt"><strong>Cadastro pela equipe</strong><p>Registro de visitantes e encaminhamentos.</p><div class="link-url" id="teamLink"></div></div>
+            <div class="link-actions"><button class="btn-outline" onclick="openLink('teamLink')"><i class="ti ti-external-link"></i>Abrir</button><button class="btn-outline" onclick="copyLink('teamLink')"><i class="ti ti-copy"></i>Copiar</button></div>
+          </div>
+          <div class="link-card">
+            <div class="ic" style="background:var(--blue-100);color:var(--blue-600)"><i class="ti ti-qrcode"></i></div>
+            <div class="txt"><strong>Cadastro do visitante</strong><p>Link para QR code e autoatendimento.</p><div class="link-url" id="visitorLink"></div></div>
+            <div class="link-actions"><button class="btn-outline" onclick="openLink('visitorLink')"><i class="ti ti-external-link"></i>Abrir</button><button class="btn-outline" onclick="copyLink('visitorLink')"><i class="ti ti-copy"></i>Copiar</button></div>
+          </div>
+        </div>
+      </details>
     </div>
   </div>
 
@@ -295,17 +526,18 @@
   </div>
 
   <div id="screen-people" class="screen-panel">
-    <div class="dashboard-header">
-      <div>
-        <p class="eyebrow">Base de pessoas</p>
-        <h2>Todos os perfis</h2>
-      </div>
-      <span class="people-total" id="peopleTotal"></span>
+    <div class="people-page-header">
+      <div><p class="eyebrow">BASE DE PESSOAS</p><h2>Cadastros e acompanhamento</h2><p>Pesquise, filtre e abra qualquer perfil da jornada.</p></div>
+      <div class="people-header-actions"><button class="btn-outline" type="button" onclick="exportPeopleDirectory()"><i class="ti ti-download"></i>Exportar lista</button><button class="btn-primary" type="button" onclick="openNewPersonFromDirectory()"><i class="ti ti-user-plus"></i>Adicionar pessoa</button></div>
     </div>
+    <div class="people-overview-strip" id="peopleOverviewStrip"></div>
     <div class="people-toolbar">
-      <div class="people-search"><i class="ti ti-search"></i><input type="text" id="peopleSearch" placeholder="Buscar por nome, WhatsApp ou e-mail" oninput="renderPeopleDirectory()"></div>
-      <select id="peopleStageFilter" onchange="renderPeopleDirectory()"><option value="all">Todas as etapas</option></select>
+      <div class="people-search"><i class="ti ti-search"></i><input type="search" id="peopleSearch" placeholder="Buscar nome, WhatsApp, e-mail ou congregação" oninput="renderPeopleDirectory()"><button class="people-search-clear" id="peopleSearchClear" type="button" aria-label="Limpar busca" onclick="clearPeopleSearch()" hidden>×</button></div>
+      <select id="peopleStageFilter" aria-label="Filtrar etapa" onchange="renderPeopleDirectory()"><option value="all">Todas as etapas</option></select>
+      <select id="peopleOriginFilter" aria-label="Filtrar origem do cadastro" onchange="renderPeopleDirectory()"><option value="all">Todas as origens</option></select>
+      <select id="peopleSort" aria-label="Ordenar pessoas" onchange="renderPeopleDirectory()"><option value="recent">Mais recentes</option><option value="oldest">Mais antigas</option><option value="name-asc">Nome A–Z</option><option value="name-desc">Nome Z–A</option><option value="stage-oldest">Mais tempo na etapa</option></select>
     </div>
+    <div class="people-results-heading"><strong id="peopleResultsLabel">Todos os perfis</strong><span id="peopleTotal"></span></div>
     <div class="people-directory" id="peopleDirectory"></div>
   </div>
 </div>
@@ -324,6 +556,14 @@
     </div>
     <div id="stageListBody"></div>
     <button class="btn-primary block" style="margin-top:12px" onclick="openNewPersonFromStage()"><i class="ti ti-user-plus"></i>Adicionar pessoa</button>
+  </div>
+</div>
+
+<div class="overlay" id="managementQueryModal" style="z-index:75">
+  <div class="modal management-query-modal">
+    <div class="modal-head"><div><p class="panel-kicker" id="managementQueryKicker">CONSULTA GERENCIAL</p><h2 id="managementQueryTitle">Resultado</h2></div><button class="close-x" onclick="closeModal('managementQueryModal')">×</button></div>
+    <p id="managementQueryDescription" class="management-query-description"></p>
+    <div id="managementQueryResults" class="management-query-results"></div>
   </div>
 </div>
 
@@ -375,7 +615,7 @@
 <div class="toast" id="toast"></div>
 <script src="store.js"></script>
 <script>
-var currentStage=null,currentPersonId=null,pendingRoutePersonId=null,newPersonStage=null,statPeriod=7,retryingInChurch=false;
+var currentStage=null,currentPersonId=null,pendingRoutePersonId=null,newPersonStage=null,statPeriod=30,customPeriodRange=null,retryingInChurch=false;
 
 function getDailyPanelPassword(){
   var now=new Date();
@@ -537,8 +777,9 @@ function renderAttendanceBoard(){
       '<div class="attendance-title"><span class="attendance-stage-icon '+stage.accent+'"><i class="ti '+stage.icon+'"></i></span><h3>'+stage.label+'</h3></div><span class="attendance-count" title="Total nesta etapa">'+allInStage.length+'</span>'+
       '</div>'+ 
       '<div class="attendance-list">'+(list.length ? list.map(function(p){
+        var elapsed=daysInCurrentStage(p);
         return '<div class="attendance-item" onclick="openPerson(\''+p.id+'\')">'+avatarHtml(p,28)+
-          '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+daysSince(lastHistoryDate(p))+'</small></div></div>';
+          '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+(elapsed<999999?stageTimeLabel(elapsed):'Tempo na etapa não registrado')+'</small></div></div>';
       }).join('') : '<div style="font-size:12px;color:var(--muted);padding:6px 0;">Nenhuma pessoa nesta etapa.</div>')+
       (allInStage.length>5?'<button class="view-stage-btn" onclick="openStage(\''+stage.id+'\')">Ver todas as '+allInStage.length+' pessoas <i class="ti ti-arrow-right"></i></button>':'')+'</div>'+
       '</div>';
@@ -549,42 +790,172 @@ function renderPeopleDirectory(){
   var root=document.getElementById('peopleDirectory');
   var search=document.getElementById('peopleSearch');
   var filter=document.getElementById('peopleStageFilter');
-  if(!root||!search||!filter)return;
-  var previous=filter.value||'all';
-  if(filter.options.length===1){
-    STAGES.forEach(function(stage){
-      var option=document.createElement('option');
-      option.value=stage.id;option.textContent=stage.label;filter.appendChild(option);
-    });
-    filter.value=previous;
-  }
+  var originFilter=document.getElementById('peopleOriginFilter');
+  var sort=document.getElementById('peopleSort');
+  if(!root||!search||!filter||!originFilter||!sort)return;
+  if(filter.options.length===1)STAGES.forEach(function(stage){var option=document.createElement('option');option.value=stage.id;option.textContent=stage.label;filter.appendChild(option);});
+  if(originFilter.options.length===1)STAGES.filter(function(stage){return ENTRY_STAGES.includes(stage.id);}).forEach(function(stage){var option=document.createElement('option');option.value=stage.id;option.textContent=stage.label;originFilter.appendChild(option);});
+  renderPeopleOverview();
   var query=search.value.trim().toLowerCase();
   var stageValue=filter.value;
+  var originValue=originFilter.value;
   var people=peopleFiltered().filter(function(p){
     var matchesStage=stageValue==='all'||p.stage===stageValue;
-    var text=((p.nome||'')+' '+(p.telefone||'')+' '+(p.email||'')).toLowerCase();
-    return matchesStage&&(!query||text.indexOf(query)>-1);
-  }).sort(function(a,b){return new Date(b.createdAt||0)-new Date(a.createdAt||0);});
-  document.getElementById('peopleTotal').textContent=people.length+' perfil'+(people.length===1?'':'is');
+    var matchesOrigin=originValue==='all'||entryTypeOfPerson(p)===originValue;
+    var congregation=congregationDisplayName(p.congregacao||'');
+    var text=((p.nome||'')+' '+(p.telefone||'')+' '+(p.email||'')+' '+congregation+' '+(p.bairro||'')).toLowerCase();
+    return matchesStage&&matchesOrigin&&(!query||text.indexOf(query)>-1);
+  });
+  var sortMode=sort.value;
+  people.sort(function(a,b){
+    if(sortMode==='name-asc')return (a.nome||'').localeCompare(b.nome||'','pt-BR');
+    if(sortMode==='name-desc')return (b.nome||'').localeCompare(a.nome||'','pt-BR');
+    if(sortMode==='oldest')return new Date(a.createdAt||0)-new Date(b.createdAt||0);
+    if(sortMode==='stage-oldest')return daysInCurrentStage(b)-daysInCurrentStage(a);
+    return new Date(b.createdAt||0)-new Date(a.createdAt||0);
+  });
+  document.getElementById('peopleTotal').textContent=people.length+' resultado'+(people.length===1?'':'s');
+  document.getElementById('peopleResultsLabel').textContent=query||stageValue!=='all'||originValue!=='all'?'Resultados da busca':'Todos os perfis';
+  document.getElementById('peopleSearchClear').hidden=!search.value;
   if(!people.length){
-    root.innerHTML='<div class="people-empty"><i class="ti ti-users-minus"></i>Nenhum perfil encontrado com esses filtros.</div>';
+    root.innerHTML='<div class="people-empty"><i class="ti ti-users-minus"></i><strong>Nenhuma pessoa encontrada</strong><span>Experimente mudar a busca ou limpar algum filtro.</span></div>';
     return;
   }
   root.innerHTML=people.map(function(p){
     var stage=STAGES.find(function(s){return s.id===p.stage;})||{label:'Sem etapa',accent:'blue'};
+    var origin=STAGES.find(function(item){return item.id===entryTypeOfPerson(p);});
     var contact=p.telefone||p.email||'Sem contato informado';
-    return '<div class="person-directory-card" onclick="openPerson(\''+p.id+'\')">'+avatarHtml(p,42)+
-      '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+contact+'</small></div>'+
-      '<span class="person-directory-stage '+stage.accent+'">'+stage.label+'</span></div>';
+    var unit=congregationDisplayName(p.congregacao||'');
+    var registered=p.createdAt?'Cadastro '+formatDateBR(p.createdAt):'Data não informada';
+    var pending=p.pendingSync||p.pendingSyncMembro;
+    return '<button class="person-directory-card" type="button" data-person-id="'+excelEscape(p.id)+'" aria-label="Abrir perfil de '+excelEscape(p.nome||'pessoa')+'">'+avatarHtml(p,42)+
+      '<span class="info"><strong>'+excelEscape(p.nome||'?')+'</strong><small>'+excelEscape(contact)+'</small></span>'+
+      '<span class="person-directory-stage '+stage.accent+'">'+excelEscape(stage.label)+'</span>'+
+      '<span class="person-directory-meta"><span class="person-directory-origin">'+excelEscape(origin?'Origem: '+origin.label:'')+'</span><span class="person-directory-origin">'+excelEscape(unit)+'</span><span class="person-directory-origin">'+excelEscape(registered)+'</span>'+(pending?'<span class="people-pending-badge">Pendente</span>':'')+'</span>'+
+      '<i class="ti ti-chevron-right person-directory-arrow" aria-hidden="true"></i></button>';
   }).join('');
+  root.querySelectorAll('[data-person-id]').forEach(function(card){card.addEventListener('click',function(){openPerson(card.getAttribute('data-person-id'));});});
+}
+
+function renderPeopleOverview(){
+  var root=document.getElementById('peopleOverviewStrip');
+  if(!root)return;
+  var people=peopleFiltered();
+  var summary=[
+    {label:'Pessoas na base',count:people.length,tone:'blue'},
+    {label:'Visitantes',count:people.filter(function(person){return entryTypeOfPerson(person)==='visitante';}).length,tone:'blue'},
+    {label:'Novos convertidos',count:people.filter(function(person){return entryTypeOfPerson(person)==='convertido';}).length,tone:'green'},
+    {label:'Reconciliações',count:people.filter(function(person){return entryTypeOfPerson(person)==='reconciliado';}).length,tone:'ember'}
+  ];
+  root.innerHTML=summary.map(function(item){return '<div class="people-overview-item"><span class="people-overview-dot '+item.tone+'"></span><span class="people-overview-copy"><span>'+item.label+'</span><strong>'+item.count+'</strong></span></div>';}).join('');
+}
+
+function clearPeopleSearch(){
+  var search=document.getElementById('peopleSearch');
+  if(!search)return;
+  search.value='';
+  renderPeopleDirectory();
+  search.focus();
+}
+
+function exportPeopleDirectory(){
+  var search=document.getElementById('peopleSearch');
+  var stage=document.getElementById('peopleStageFilter');
+  var origin=document.getElementById('peopleOriginFilter');
+  var query=search.value.trim().toLowerCase();
+  var list=peopleFiltered().filter(function(person){
+    var matchesStage=stage.value==='all'||person.stage===stage.value;
+    var matchesOrigin=origin.value==='all'||entryTypeOfPerson(person)===origin.value;
+    var text=((person.nome||'')+' '+(person.telefone||'')+' '+(person.email||'')+' '+congregationDisplayName(person.congregacao||'')+' '+(person.bairro||'')).toLowerCase();
+    return matchesStage&&matchesOrigin&&(!query||text.indexOf(query)>-1);
+  });
+  if(!list.length){showToast('Nenhuma pessoa para exportar com esses filtros.');return;}
+  downloadExcel('relatorio-pessoas-filtrado-'+new Date().toISOString().slice(0,10)+'.xls',list);
+  showToast('Lista exportada ('+list.length+' pessoas).');
 }
 
 /* ===================== DASHBOARD ===================== */
 
 function setStatPeriod(days){
   statPeriod=days;
+  customPeriodRange=null;
   document.querySelectorAll('#periodToggle button').forEach(function(b){b.classList.toggle('active', Number(b.dataset.d)===days);});
+  var range=rangeForDays(days);
+  document.getElementById('customPeriodStart').value=dateInputValue(range.start);
+  document.getElementById('customPeriodEnd').value=dateInputValue(range.end);
+  document.getElementById('customPeriodControls').classList.remove('is-active');
   renderDashboard();
+}
+
+function dateInputValue(date){
+  return [date.getFullYear(),String(date.getMonth()+1).padStart(2,'0'),String(date.getDate()).padStart(2,'0')].join('-');
+}
+
+function addCalendarDays(date,days){
+  var result=new Date(date.getFullYear(),date.getMonth(),date.getDate());
+  result.setDate(result.getDate()+days);
+  return result;
+}
+
+function rangeForDays(days){
+  var end=new Date();
+  end=new Date(end.getFullYear(),end.getMonth(),end.getDate());
+  return {start:addCalendarDays(end,-days+1),end:end};
+}
+
+function getSelectedPeriodRange(){
+  if(customPeriodRange){
+    return {start:parsePanelDate(customPeriodRange.start),end:parsePanelDate(customPeriodRange.end)};
+  }
+  return rangeForDays(statPeriod);
+}
+
+function rangeLength(range){
+  if(!range||!range.start||!range.end)return 0;
+  return panelDayNumber(range.end)-panelDayNumber(range.start)+1;
+}
+
+function periodLabel(range){
+  if(customPeriodRange)return formatDateBR(dateInputValue(range.start))+' – '+formatDateBR(dateInputValue(range.end));
+  return 'Últimos '+statPeriod+' dias';
+}
+
+function dateIsInRange(value,range){
+  var date=parsePanelDate(value);
+  if(!date||!range||!range.start||!range.end)return false;
+  var day=panelDayNumber(date);
+  return day>=panelDayNumber(range.start)&&day<=panelDayNumber(range.end);
+}
+
+function comparisonRange(range){
+  var length=rangeLength(range);
+  var end=addCalendarDays(range.start,-1);
+  return {start:addCalendarDays(end,-length+1),end:end};
+}
+
+function applyCustomPeriod(){
+  var startValue=document.getElementById('customPeriodStart').value;
+  var endValue=document.getElementById('customPeriodEnd').value;
+  var start=parsePanelDate(startValue);
+  var end=parsePanelDate(endValue);
+  var today=panelDayNumber(new Date());
+  if(!startValue||!endValue||!start||!end){showToast('Escolha as datas inicial e final do período.');return;}
+  if(panelDayNumber(start)>panelDayNumber(end)){showToast('A data inicial precisa ser anterior ou igual à final.');return;}
+  if(panelDayNumber(end)>today){showToast('A data final não pode estar no futuro.');return;}
+  customPeriodRange={start:startValue,end:endValue};
+  statPeriod=rangeLength({start:start,end:end});
+  document.querySelectorAll('#periodToggle button').forEach(function(button){button.classList.remove('active');});
+  document.getElementById('customPeriodControls').classList.add('is-active');
+  renderDashboard();
+}
+
+function initializePeriodControls(){
+  var range=rangeForDays(statPeriod);
+  var today=dateInputValue(new Date());
+  document.getElementById('customPeriodStart').max=today;
+  document.getElementById('customPeriodEnd').max=today;
+  document.getElementById('customPeriodStart').value=dateInputValue(range.start);
+  document.getElementById('customPeriodEnd').value=dateInputValue(range.end);
 }
 
 function peopleFiltered(){
@@ -593,8 +964,248 @@ function peopleFiltered(){
 }
 
 function daysAgo(iso){
-  if(!iso)return 999999;
-  return Math.floor((Date.now()-new Date(iso).getTime())/86400000);
+  var date=parsePanelDate(iso);
+  if(!date)return 999999;
+  return panelDayNumber(new Date())-panelDayNumber(date);
+}
+
+function parsePanelDate(value){
+  if(!value)return null;
+  var dateOnly=String(value).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  var date=dateOnly?new Date(Number(dateOnly[1]),Number(dateOnly[2])-1,Number(dateOnly[3])):new Date(value);
+  return isNaN(date.getTime())?null:date;
+}
+
+function panelDayNumber(date){
+  return Math.floor(Date.UTC(date.getFullYear(),date.getMonth(),date.getDate())/86400000);
+}
+
+function peopleInDateRange(people,field,range){
+  return people.filter(function(person){return dateIsInRange(person[field],range);});
+}
+
+function daysInCurrentStage(person){
+  var stageDate=parsePanelDate(lastHistoryDate(person));
+  return stageDate?Math.max(0,daysAgo(stageDate)):999999;
+}
+
+function daysInCurrentSubStage(person){
+  var history=person.subHistory||[];
+  var current=history.length?history[history.length-1]:null;
+  var stageDate=parsePanelDate(current&&current.date);
+  return stageDate?Math.max(0,daysAgo(stageDate)):999999;
+}
+
+function formatDurationDays(days){
+  if(days===0)return 'hoje';
+  if(days===1)return '1 dia';
+  return days+' dias';
+}
+
+function stageTimeLabel(days){
+  return days===0?'Nesta etapa desde hoje':'Há '+formatDurationDays(days)+' nesta etapa';
+}
+
+function stageTenureSummary(people,stageId){
+  var durations=people.filter(function(person){return person.stage===stageId;}).map(daysInCurrentStage).filter(function(days){return days<999999;});
+  if(!durations.length)return {average:null,oldest:null};
+  var total=durations.reduce(function(sum,days){return sum+days;},0);
+  return {average:Math.round(total/durations.length),oldest:Math.max.apply(null,durations)};
+}
+
+function subStageTenureSummary(people,subStageId){
+  var durations=people.filter(function(person){return person.stage==='jornada_membro'&&person.subStage===subStageId;}).map(daysInCurrentSubStage).filter(function(days){return days<999999;});
+  if(!durations.length)return {average:null,oldest:null};
+  var total=durations.reduce(function(sum,days){return sum+days;},0);
+  return {average:Math.round(total/durations.length),oldest:Math.max.apply(null,durations)};
+}
+
+function isNewConvertRecord(person){
+  return person.stage==='convertido'||person.origem==='convertido'||
+    (person.history||[]).some(function(entry){return entry.stage==='convertido';});
+}
+
+function peopleAcceptedJesusInPeriod(people,range){
+  return people.filter(function(person){
+    if(!isNewConvertRecord(person)||!person.dataAceitouJesus)return false;
+    return dateIsInRange(person.dataAceitouJesus,range);
+  }).sort(function(a,b){return new Date(b.dataAceitouJesus)-new Date(a.dataAceitouJesus);});
+}
+
+function renderRegistrationTrend(people,currentCount,previousCount){
+  var host=document.getElementById('trendChart');
+  if(!host)return;
+  var range=getSelectedPeriodRange();
+  var periodDays=rangeLength(range);
+  var spansMonths=range.start.getFullYear()!==range.end.getFullYear()||range.start.getMonth()!==range.end.getMonth();
+  var monthly=periodDays>21||(spansMonths&&periodDays>7);
+  var bucketsInfo=[];
+  if(monthly){
+    var monthCount=(range.end.getFullYear()-range.start.getFullYear())*12+range.end.getMonth()-range.start.getMonth()+1;
+    for(var monthIndex=0;monthIndex<monthCount;monthIndex++){
+      var monthDate=new Date(range.start.getFullYear(),range.start.getMonth()+monthIndex,1);
+      var monthEnd=new Date(monthDate.getFullYear(),monthDate.getMonth()+1,0);
+      var bucketStart=monthIndex===0?range.start:monthDate;
+      var bucketEnd=monthIndex===monthCount-1?range.end:monthEnd;
+      bucketsInfo.push({start:bucketStart,end:bucketEnd,year:monthDate.getFullYear(),month:monthDate.getMonth()});
+    }
+  }else{
+    var dayBucketCount=Math.min(periodDays,21);
+    for(var dayIndex=0;dayIndex<dayBucketCount;dayIndex++){
+      var startOffset=Math.floor(dayIndex*periodDays/dayBucketCount);
+      var endOffset=Math.min(periodDays-1,Math.floor((dayIndex+1)*periodDays/dayBucketCount)-1);
+      bucketsInfo.push({start:addCalendarDays(range.start,startOffset),end:addCalendarDays(range.start,endOffset)});
+    }
+  }
+  var count=bucketsInfo.length;
+  var wideChart=(monthly&&count>12)||(!monthly&&count>14);
+  var buckets=Array.from({length:count},function(){return 0;});
+  people.forEach(function(person){
+    var date=parsePanelDate(person.createdAt);
+    if(!dateIsInRange(date,range))return;
+    var index;
+    if(monthly){index=(date.getFullYear()-range.start.getFullYear())*12+date.getMonth()-range.start.getMonth();}
+    else{
+      var dayOffset=panelDayNumber(date)-panelDayNumber(range.start);
+      index=Math.min(count-1,Math.floor(dayOffset*count/periodDays));
+    }
+    buckets[Math.max(0,index)]++;
+  });
+  var maxValue=Math.max(1,Math.max.apply(null,buckets));
+  var max=Math.max(1,Math.ceil(maxValue*1.25));
+  var width=monthly&&count>12?count*88:(!monthly&&count>14?count*54:760),height=220,left=34,right=12,top=26,bottom=30;
+  var plotWidth=width-left-right,plotHeight=height-top-bottom,slot=plotWidth/count;
+  var grid=[0,Math.ceil(maxValue/2),maxValue].filter(function(value,index,array){return array.indexOf(value)===index;});
+  var gridMarkup=grid.map(function(value){
+    var y=top+plotHeight-(value/max)*plotHeight;
+    return '<line class="trend-gridline" x1="'+left+'" y1="'+y+'" x2="'+(width-right)+'" y2="'+y+'"></line><text class="trend-axis-label" x="'+(left-8)+'" y="'+(y+3)+'" text-anchor="end">'+value+'</text>';
+  }).join('');
+  var bars=buckets.map(function(value,index){
+    var barWidth=Math.min(monthly?50:34,slot*.48);
+    var barHeight=value?Math.max(3,(value/max)*plotHeight):0;
+    var x=left+slot*index+(slot-barWidth)/2;
+    var y=top+plotHeight-barHeight;
+    var valueY=Math.max(top+12,y-6);
+    var bucket=bucketsInfo[index];
+    var startDate=bucket.start;
+    var endDate=bucket.end;
+    var shortLabel=monthly?startDate.toLocaleDateString('pt-BR',{month:'short',year:'2-digit'}).replace('.',''):
+      periodDays<=7?startDate.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.',''):
+      startDate.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'})+(panelDayNumber(endDate)>panelDayNumber(startDate)?'–'+endDate.toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}):'');
+    var fullLabel=formatDateBR(dateInputValue(startDate))+(panelDayNumber(endDate)>panelDayNumber(startDate)?' a '+formatDateBR(dateInputValue(endDate)):'');
+    return '<g><title>'+fullLabel+': '+value+' cadastro'+(value===1?'':'s')+'</title><rect class="trend-bar" x="'+x+'" y="'+y+'" width="'+barWidth+'" height="'+barHeight+'" rx="5"></rect><text class="trend-value-label" x="'+(left+slot*index+slot/2)+'" y="'+valueY+'" text-anchor="middle">'+value+'</text><text class="trend-axis-label" x="'+(left+slot*index+slot/2)+'" y="'+(height-8)+'" text-anchor="middle">'+shortLabel+'</text></g>';
+  }).join('');
+  var label=periodLabel(range);
+  host.classList.toggle('trend-chart-wide',wideChart);
+  host.style.setProperty('--trend-chart-width',width+'px');
+  host.innerHTML='<svg viewBox="0 0 '+width+' '+height+'" role="img" aria-label="Cadastros '+(monthly?'por mês':'por dia')+': '+label+'">'+gridMarkup+bars+'</svg>';
+  document.getElementById('trendTotal').textContent=currentCount;
+  document.getElementById('trendPeriodLabel').textContent=label+' · '+(monthly?'por mês':'por dia');
+  var comparison=document.getElementById('trendComparison');
+  if(previousCount===0){comparison.textContent=currentCount?'Sem cadastros no período anterior':'Sem variação';comparison.className='trend-comparison'+(currentCount?' positive':'');}
+  else{
+    var delta=Math.round(((currentCount-previousCount)/previousCount)*100);
+    comparison.textContent=(delta>0?'↑ ':delta<0?'↓ ':'')+Math.abs(delta)+'% vs. período anterior';
+    comparison.className='trend-comparison '+(delta>0?'positive':delta<0?'negative':'');
+  }
+}
+
+function renderStageAnalysis(people){
+  var root=document.getElementById('stageAnalysis');
+  if(!root)return;
+  var total=people.length;
+  var counts=STAGES.map(function(stage){return {stage:stage,count:people.filter(function(person){return person.stage===stage.id;}).length};});
+  var max=Math.max(1,Math.max.apply(null,counts.map(function(item){return item.count;})));
+  document.getElementById('stageBaseLabel').textContent=total+' na base';
+  root.innerHTML=counts.map(function(item){
+    var percent=total?Math.round((item.count/total)*100):0;
+    var width=item.count?Math.max(4,(item.count/max)*100):0;
+    var tenure=stageTenureSummary(people,item.stage.id);
+    var tenureText=tenure.average===null?'Tempo na etapa: sem dados': 'Média '+formatDurationDays(tenure.average)+' · maior espera '+formatDurationDays(tenure.oldest);
+    return '<div class="stage-analysis-row" role="button" tabindex="0" onclick="openStage(\''+item.stage.id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openStage(\''+item.stage.id+'\')}"><span class="stage-analysis-name">'+excelEscape(item.stage.label)+'</span><span class="stage-analysis-track"><span class="stage-analysis-fill '+item.stage.accent+'" style="display:block;width:'+width+'%"></span></span><strong class="stage-analysis-value">'+item.count+'</strong><span class="stage-analysis-share">'+percent+'% da base atual</span><span class="stage-analysis-tenure">'+tenureText+'</span></div>';
+  }).join('');
+}
+
+function managementQueryPeople(key,people){
+  if(key==='stalled')return people.filter(function(person){return person.stage!=='membro'&&daysInCurrentStage(person)>=14;}).sort(function(a,b){return daysInCurrentStage(b)-daysInCurrentStage(a);});
+  if(key==='sync')return people.filter(function(person){return person.pendingSync||person.pendingSyncMembro;});
+  if(key==='no-contact')return people.filter(function(person){return !String(person.telefone||'').trim()&&!String(person.email||'').trim();});
+  if(key==='no-congregation')return people.filter(function(person){return !String(person.congregacao||'').trim();});
+  if(key==='accepted-jesus')return peopleAcceptedJesusInPeriod(people,getSelectedPeriodRange());
+  return [];
+}
+
+function renderManagementInsights(people){
+  var root=document.getElementById('managementInsights');
+  if(!root)return;
+  var definitions=[
+    {key:'stalled',title:'Sem avanço há 14 dias ou mais',detail:'Pessoas que podem precisar de contato ou atualização.',tone:'warn'},
+    {key:'sync',title:'Sincronização pendente',detail:'Cadastros com retorno pendente do inChurch.',tone:'info'},
+    {key:'no-contact',title:'Sem telefone e sem e-mail',detail:'Perfis sem canal de contato registrado.',tone:'warn'},
+    {key:'no-congregation',title:'Sem congregação informada',detail:'Cadastros que precisam de classificação da unidade.',tone:'info'}
+  ];
+  var unique={};
+  definitions.forEach(function(item){managementQueryPeople(item.key,people).forEach(function(person){unique[person.id]=true;});});
+  document.getElementById('attentionTotal').textContent=Object.keys(unique).length;
+  root.innerHTML=definitions.map(function(item){
+    var count=managementQueryPeople(item.key,people).length;
+    var tone=count?(item.tone==='warn'?'':' info'):' good';
+    var detail=count?item.detail:'Nenhum registro nesta consulta.';
+    return '<button class="management-insight" type="button" onclick="openManagementQuery(\''+item.key+'\')"><span class="insight-indicator'+tone+'"></span><span class="insight-copy"><strong>'+item.title+'</strong><small>'+detail+'</small></span><span class="insight-count">'+count+'</span></button>';
+  }).join('');
+}
+
+function renderCongregationRanking(people){
+  var root=document.getElementById('congregationRanking');
+  if(!root)return;
+  var groups={};
+  people.forEach(function(person){
+    var key=String(person.congregacao||'').trim()||'__unassigned__';
+    if(!groups[key])groups[key]={id:key==='__unassigned__'?'':key,name:key==='__unassigned__'?'Não informada':congregationDisplayName(key),total:0,newCount:0,members:0};
+    groups[key].total++;
+    if(dateIsInRange(person.createdAt,getSelectedPeriodRange()))groups[key].newCount++;
+    if(person.stage==='membro')groups[key].members++;
+  });
+  var ranked=Object.keys(groups).map(function(key){return groups[key];}).sort(function(a,b){return b.newCount-a.newCount||b.total-a.total;}).slice(0,6);
+  var max=Math.max(1,Math.max.apply(null,ranked.map(function(item){return item.newCount;})));
+  if(!ranked.length||!ranked.some(function(item){return item.newCount>0;})){
+    root.innerHTML='<div class="empty-manager-state">Ainda não há novos cadastros no período selecionado.</div>';return;
+  }
+  root.innerHTML='<div class="ranking-list">'+ranked.map(function(item){
+    return '<button class="ranking-row" type="button" data-congregation="'+excelEscape(item.id)+'" title="'+item.total+' pessoas na base · '+item.members+' membros"><span class="ranking-name">'+excelEscape(item.name)+'</span><span class="ranking-track"><span class="ranking-fill" style="display:block;width:'+Math.max(5,(item.newCount/max)*100)+'%"></span></span><strong class="ranking-count">'+item.newCount+'</strong></button>';
+  }).join('')+'</div><p class="ranking-foot">Clique em uma unidade para filtrar o painel · '+periodLabel(getSelectedPeriodRange())+'</p>';
+  root.querySelectorAll('[data-congregation]').forEach(function(button){
+    button.addEventListener('click',function(){
+      var select=document.getElementById('congSelect');
+      select.value=button.getAttribute('data-congregation')||'todas';
+      renderAll();
+    });
+  });
+}
+
+function openManagementQuery(key){
+  var definitions={
+    stalled:{title:'Pessoas sem avanço',description:'Pessoas fora da etapa Membro há 14 dias ou mais, ordenadas pelo maior tempo na etapa.'},
+    sync:{title:'Sincronização pendente',description:'Cadastros que precisam de verificação da sincronização com o inChurch.'},
+    'no-contact':{title:'Cadastros sem contato',description:'Pessoas sem telefone e sem e-mail cadastrados.'},
+    'no-congregation':{title:'Cadastros sem congregação',description:'Pessoas sem unidade de cadastro informada.'},
+    'accepted-jesus':{title:'Novos convertidos · decisão por data',description:'Pessoas que passaram pela etapa “Aceitou Jesus agora” e têm data de conversão registrada no período '+periodLabel(getSelectedPeriodRange())+'.'}
+  };
+  var definition=definitions[key];
+  if(!definition)return;
+  var list=managementQueryPeople(key,peopleFiltered());
+  document.getElementById('managementQueryTitle').textContent=definition.title;
+  document.getElementById('managementQueryDescription').textContent=definition.description+' · '+list.length+' resultado'+(list.length===1?'':'s');
+  document.getElementById('managementQueryResults').innerHTML=list.length?list.map(function(person){
+    var stage=STAGES.find(function(item){return item.id===person.stage;});
+    var detail=key==='accepted-jesus'?'Aceitou Jesus em '+formatDateBR(person.dataAceitouJesus)+(stage?' · '+stage.label:''):
+      key==='stalled'?'Na etapa há '+daysInCurrentStage(person)+' dias':key==='sync'?(person.syncError||'Aguardando sincronização'):(stage?stage.label:'Etapa não identificada');
+    return '<button class="management-query-person" type="button" data-person-id="'+excelEscape(person.id)+'">'+avatarHtml(person,36)+'<span><strong>'+excelEscape(person.nome||'Sem nome')+'</strong><small>'+excelEscape(detail)+'</small></span><i class="ti ti-chevron-right"></i></button>';
+  }).join(''):'<div class="empty-manager-state">Nenhum cadastro encontrado para esta consulta.</div>';
+  document.getElementById('managementQueryResults').querySelectorAll('[data-person-id]').forEach(function(button){
+    button.addEventListener('click',function(){var id=button.getAttribute('data-person-id');closeModal('managementQueryModal');openPerson(id);});
+  });
+  openModal('managementQueryModal');
 }
 
 function dashboardStatIcon(icon){
@@ -602,67 +1213,76 @@ function dashboardStatIcon(icon){
     'ti ti-users':'<circle cx="9" cy="8" r="3"></circle><path d="M3 21v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2"></path><path d="M16 4a3 3 0 0 1 0 6"></path><path d="M21 21v-2a5 5 0 0 0-3.5-4.8"></path>',
     'ti ti-user-plus':'<circle cx="9" cy="8" r="3"></circle><path d="M3 21v-2a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v2"></path><path d="M19 8v6"></path><path d="M16 11h6"></path>',
     'ti ti-rocket':'<path d="M5 15l-2 2 4 1 1 4 2-2"></path><path d="M15 5c2-2 5-3 7-3 0 2-1 5-3 7l-7 7-5-5z"></path><circle cx="16" cy="8" r="1"></circle>',
-    'ti ti-award':'<circle cx="12" cy="8" r="5"></circle><path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"></path><path d="m10 8 1.3 1.3L14 6.7"></path>'
+    'ti ti-award':'<circle cx="12" cy="8" r="5"></circle><path d="M8.5 12.5 7 22l5-3 5 3-1.5-9.5"></path><path d="m10 8 1.3 1.3L14 6.7"></path>',
+    'ti ti-clock':'<circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path>',
+    'ti ti-refresh':'<path d="M20 11a8 8 0 0 0-14.9-4L4 9"></path><path d="M4 5v4h4"></path><path d="M4 13a8 8 0 0 0 14.9 4L20 15"></path><path d="M20 19v-4h-4"></path>'
   };
-  return '<svg viewBox="0 0 24 24" aria-hidden="true">'+(paths[icon]||paths['ti ti-users'])+'</svg>';
+  return '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(paths[icon]||paths['ti ti-users'])+'</svg>';
+}
+
+function entryTypeOfPerson(person){
+  if(person.origem)return person.origem;
+  var firstHistory=person.history&&person.history.length?person.history[0].stage:'';
+  return firstHistory||person.stage;
+}
+
+function renderEntryTypeStats(people){
+  var root=document.getElementById('entryTypeStats');
+  if(!root)return;
+  var types=[
+    {id:'visitante',label:'Visitantes',icon:'ti-door-enter',accent:'blue'},
+    {id:'convertido',label:'Novos convertidos',icon:'ti-sparkles',accent:'green'},
+    {id:'reconciliado',label:'Reconciliações',icon:'ti-refresh',accent:'ember'},
+    {id:'novo_membro',label:'Vieram de outra igreja',icon:'ti-suitcase',accent:'blue'}
+  ];
+  document.getElementById('entryTypeBaseLabel').textContent='Origem do cadastro · '+people.length+' perfis filtrados';
+  root.innerHTML=types.map(function(type){
+    var count=people.filter(function(person){return entryTypeOfPerson(person)===type.id;}).length;
+    var share=people.length?Math.round((count/people.length)*100):0;
+    return '<button class="entry-type-card" type="button" title="Ver '+count+' '+type.label.toLowerCase()+'" onclick="openStage(\''+type.id+'\')">'+
+      '<span class="entry-type-icon '+type.accent+'">'+localIcon(type.icon)+'</span>'+ 
+      '<span class="entry-type-name">'+type.label+'</span><strong class="entry-type-count">'+count+'</strong>'+ 
+      '<span class="entry-type-share">'+share+'% da base atual</span></button>';
+  }).join('');
 }
 
 function renderDashboard(){
   var people=peopleFiltered();
+  var currentRange=getSelectedPeriodRange();
+  var previousRange=comparisonRange(currentRange);
   renderNewRegistrations(people);
   var totalActive=people.filter(function(p){return p.stage!=='membro';}).length;
   var members=people.filter(function(p){return p.stage==='membro';}).length;
   var growth=people.filter(function(p){return p.stage==='gc';}).length;
-  var total=people.length||1;
-  var conversion=Math.round((members/total)*100);
-
-  var currP=people.filter(function(p){return daysAgo(p.createdAt)<statPeriod;}).length;
-  var prevP=people.filter(function(p){var d=daysAgo(p.createdAt);return d>=statPeriod&&d<statPeriod*2;}).length;
-  var deltaTxt, deltaTone;
-  if(prevP===0){
-    deltaTxt = currP>0 ? '+'+currP+' vs período anterior' : 'sem novos ainda';
-    deltaTone = currP>0 ? 'up' : 'neutral';
-  } else {
-    var pct=Math.round(((currP-prevP)/prevP)*100);
-    deltaTxt=(pct>=0?'↑ ':'↓ ')+Math.abs(pct)+'% vs período anterior';
-    deltaTone=pct>0?'up':(pct<0?'down':'neutral');
-  }
-
+  var currP=peopleInDateRange(people,'createdAt',currentRange).length;
+  var prevP=peopleInDateRange(people,'createdAt',previousRange).length;
+  var conversionsInPeriod=peopleAcceptedJesusInPeriod(people,currentRange).length;
+  var stalled=managementQueryPeople('stalled',people).length;
+  var syncPending=managementQueryPeople('sync',people).length;
+  var memberShare=people.length?Math.round((members/people.length)*100):0;
+  var changeText=prevP===0?(currP?'Sem cadastros no período anterior':'Sem novos cadastros'):
+    ((currP>prevP?'↑ ':currP<prevP?'↓ ':'')+Math.abs(Math.round(((currP-prevP)/prevP)*100))+'% vs. período anterior');
   var cards=[
-    {icon:'ti ti-users',bg:'var(--blue-100)',color:'var(--blue-600)',label:'Em acompanhamento',value:totalActive,trend:totalActive+' fora da etapa Membro',tone:'neutral'},
-    {icon:'ti ti-user-plus',bg:'var(--green-100)',color:'var(--green-dark)',label:'Novos ('+statPeriod+' dias)',value:currP,trend:deltaTxt,tone:deltaTone},
-    {icon:'ti ti-rocket',bg:'var(--ember-100)',color:'var(--ember-dark)',label:'Em grupo de crescimento',value:growth,trend:'em integração',tone:'neutral'},
-    {icon:'ti ti-award',bg:'var(--green-100)',color:'var(--green-dark)',label:'Membros',value:members,trend:conversion+'% de conversão',tone:'up'},
+    {icon:'ti ti-users',bg:'var(--blue-100)',color:'var(--blue-600)',label:'Pessoas na base',value:people.length,trend:'Total de perfis cadastrados',tone:'neutral'},
+    {icon:'ti ti-user-plus',bg:'var(--green-100)',color:'var(--green-dark)',label:'Novos cadastros · período',value:currP,trend:changeText,tone:currP>=prevP?'up':'down'},
+    {icon:'ti ti-rocket',bg:'var(--ember-100)',color:'var(--ember-dark)',label:'Em jornada',value:totalActive,trend:'Ainda não chegaram à etapa Membro',tone:'neutral'},
+    {icon:'ti ti-award',bg:'var(--green-100)',color:'var(--green-dark)',label:'Membros',value:members,trend:memberShare+'% da base atual',tone:'up'},
+    {icon:'ti ti-clock',bg:'var(--ember-100)',color:'var(--ember-dark)',label:'Aguardando avanço',value:stalled,trend:'14 dias ou mais na etapa',tone:stalled?'down':'up'},
+    {icon:'ti ti-refresh',bg:'var(--blue-100)',color:'var(--blue-600)',label:'Sincronização pendente',value:syncPending,trend:'Requer verificação',tone:syncPending?'down':'up'}
   ];
   document.getElementById('dashboardStats').innerHTML=cards.map(function(c){
     return '<div class="stat-card"><div class="stat-icon" style="background:'+c.bg+';color:'+c.color+'">'+dashboardStatIcon(c.icon)+'</div>'+
       '<div class="stat-meta"><span>'+c.label+'</span><strong>'+c.value+'</strong>'+
       '<div class="stat-trend '+c.tone+'">'+c.trend+'</div></div></div>';
   }).join('');
-
-  // Donut macro: Entrada / Integração / Membro
-  var entradaCount=people.filter(function(p){return ENTRY_STAGES.includes(p.stage);}).length;
-  var integracaoCount=people.filter(function(p){return p.stage==='gc'||p.stage==='jornada_membro';}).length;
-  var segments=[
-    {label:'Portas de entrada',value:entradaCount,color:'var(--blue-500)',dot:'#1279E6'},
-    {label:'Em integração',value:integracaoCount,color:'var(--ember)',dot:'#FF7A3D'},
-    {label:'Membros',value:members,color:'var(--green)',dot:'#1E9E6B'},
-  ];
-  document.getElementById('donutChart').innerHTML=renderDonut(segments);
-  document.getElementById('donutPct').textContent=conversion+'%';
-  document.getElementById('donutLegend').innerHTML=segments.map(function(s){
-    return '<div class="donut-legend-item"><span class="dot" style="background:'+s.dot+'"></span><span class="lbl">'+s.label+'</span><span class="val">'+s.value+'</span></div>';
-  }).join('');
-
-  // Funil por etapa
-  var maxCount=Math.max(1,Math.max.apply(null,STAGES.map(function(s){return people.filter(function(p){return p.stage===s.id;}).length;})));
-  document.getElementById('funnelList').innerHTML=STAGES.map(function(s){
-    var count=people.filter(function(p){return p.stage===s.id;}).length;
-    return '<div class="funnel-item" onclick="openStage(\''+s.id+'\')">'+
-      '<div class="funnel-label">'+s.label+'</div>'+
-      '<div class="funnel-track"><div class="funnel-bar '+(s.accent==='green'?'green':(s.accent==='ember'?'ember':''))+'" style="width:'+Math.max(6,(count/maxCount)*100)+'%"></div></div>'+
-      '<div class="funnel-qty">'+count+'</div></div>';
-  }).join('');
+  renderEntryTypeStats(people);
+  document.getElementById('dashboardUpdated').textContent='Atualizado '+new Date().toLocaleTimeString('pt-BR',{hour:'2-digit',minute:'2-digit'});
+  document.getElementById('newRegistrationsPeriod').textContent=periodLabel(currentRange);
+  document.getElementById('acceptedJesusTotal').textContent=conversionsInPeriod;
+  renderRegistrationTrend(people,currP,prevP);
+  renderStageAnalysis(people);
+  renderManagementInsights(people);
+  renderCongregationRanking(people);
 
   // Atividade recente
   var recent=people.slice().sort(function(a,b){return new Date(lastHistoryDate(b))-new Date(lastHistoryDate(a));}).slice(0,6);
@@ -685,7 +1305,8 @@ function registrationTime(iso){
 function renderNewRegistrations(people){
   var root=document.getElementById('newRegistrations');
   if(!root)return;
-  var newcomers=people.filter(function(p){return p.createdAt&&daysAgo(p.createdAt)<7;})
+  var range=getSelectedPeriodRange();
+  var newcomers=people.filter(function(p){return dateIsInRange(p.createdAt,range);})
     .sort(function(a,b){return new Date(b.createdAt)-new Date(a.createdAt);});
   var list=newcomers.slice(0,6);
   var content=list.map(function(p){
@@ -693,8 +1314,8 @@ function renderNewRegistrations(people){
     return '<div class="new-registration" onclick="openPerson(\''+p.id+'\')">'+avatarHtml(p,34)+
       '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+registrationTime(p.createdAt)+' '+(stage?'&middot; '+stage.label:'')+'</small></div><i class="ti ti-chevron-right chevron"></i></div>';
   }).join('');
-  if(!content)content='<div class="new-registration-empty">Nenhum cadastro novo nos \u00faltimos 7 dias.</div>';
-  root.innerHTML='<div class="new-registrations-head"><div class="new-registrations-title"><span class="pulse"><i class="ti ti-user-plus"></i></span><div><h3>Novos cadastros</h3><p>Chegaram nos \u00faltimos 7 dias &mdash; clique para ver os dados.</p></div></div><span class="new-count">'+newcomers.length+' novo'+(newcomers.length===1?'':'s')+'</span></div><div class="new-registration-list">'+content+'</div>';
+  if(!content)content='<div class="new-registration-empty">Nenhum cadastro novo neste período ('+periodLabel(range)+').</div>';
+  root.innerHTML='<div class="new-registration-list">'+content+'</div>';
 }
 
 function renderDonut(segments){
@@ -759,7 +1380,7 @@ function formatDateBR(iso){
   return isNaN(date.getTime())?String(iso):date.toLocaleDateString('pt-BR');
 }
 function peopleToExcelTable(list){
-  var headers=['Nome','WhatsApp','E-mail','Bairro','Data de nascimento','Estado civil','Nome do cônjuge','Etapa','Sub-etapa','Faz parte de outra igreja','Igreja anterior ou atual','Carta de recomendação','Função ministerial','Igreja que realizou o cadastro','Departamento','Quem cadastrou','Quem coletou','Observações','Quer participar de GC','Pedido de oração','Cadastrado em','Última atualização','Dias na etapa atual','Pendente inChurch','Erro de sincronização'];
+  var headers=['Nome','WhatsApp','E-mail','Bairro','Data de nascimento','Data que aceitou Jesus','Estado civil','Nome do cônjuge','Etapa','Sub-etapa','Faz parte de outra igreja','Igreja anterior ou atual','Carta de recomendação','Função ministerial','Igreja que realizou o cadastro','Departamento','Quem cadastrou','Quem coletou','Observações','Quer participar de GC','Pedido de oração','Cadastrado em','Última atualização','Dias na etapa atual','Pendente inChurch','Erro de sincronização'];
   var rows=list.map(function(p){
     var stage=STAGES.find(function(s){return s.id===p.stage;});
     var sub=p.subStage?((SUB_STAGES.find(function(s){return s.id===p.subStage;})||{}).label||p.subStage):'';
@@ -773,6 +1394,7 @@ function peopleToExcelTable(list){
       excelCell(p.email),
       excelCell(p.bairro),
       excelCell(p.dataNascimento?formatDateBR(p.dataNascimento):(p.idade||'')),
+      excelCell(formatDateBR(p.dataAceitouJesus)),
       excelCell(p.estadoCivil),
       excelCell(p.nomeConjuge),
       excelCell(stage?stage.label:p.stage),
@@ -826,7 +1448,9 @@ function exportReport(scopeStageId){
 
 function renderStageCard(s,step){
   var cong=document.getElementById('congSelect').value;
-  var count=Store.peopleInStage(s.id,cong).length;
+  var people=Store.peopleInStage(s.id,cong);
+  var count=people.length;
+  var tenure=stageTenureSummary(people,s.id);
   var resp=Store.getResponsaveis()[s.id]||'';
   var sub=s.id==='jornada_membro'?'<span class="sub-indicator"><i class="ti ti-chevrons-right"></i></span>':'';
   var eyebrow=step?'<span class="eyebrow-step">Etapa '+step+'</span>':'';
@@ -834,6 +1458,7 @@ function renderStageCard(s,step){
     '<div class="ic '+s.accent+'"><i class="ti '+s.icon+'"></i></div>'+
     '<h3>'+s.label+'</h3><div class="desc">'+s.desc+'</div>'+
     '<span class="count">'+count+'</span> <span class="count-label">pessoas</span>'+
+    '<div class="stage-duration"><i class="ti ti-clock"></i>'+(tenure.average===null?'Sem tempo registrado':'Média <strong>'+formatDurationDays(tenure.average)+'</strong> · maior <strong>'+formatDurationDays(tenure.oldest)+'</strong>')+'</div>'+ 
     (resp?'<div class="resp"><i class="ti ti-user" style="font-size:10px"></i> '+resp+'</div>':'')+'</div>';
 }
 
@@ -861,12 +1486,13 @@ function renderStageList(stageId){
   var h='';
   if(people.length===0){h='<p style="text-align:center;color:var(--muted);font-size:13px;padding:20px 0">Ninguém aqui ainda.</p>';}
   else{people.forEach(function(p){
-    var ds=daysSince(lastHistoryDate(p));
+    var elapsed=daysInCurrentStage(p);
+    var tenure=elapsed<999999?formatDurationDays(elapsed):'Tempo não registrado';
     h+='<div class="stage-list-item" onclick="openPerson(\''+p.id+'\')">'+avatarHtml(p,36)+
-      '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+ds;
+      '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>';
     if(p.pendingSync)h+=' · <span class="badge-pending"'+(p.syncError?' title="'+excelEscape(p.syncError)+'"':'')+'>pendente</span>';
     if(p.agenteIntegrante&&stageId==='gc')h+=' · Agente: '+p.agenteIntegrante;
-    h+='</small></div><i class="ti ti-chevron-right" style="color:var(--muted)"></i></div>';
+    h+='</small><span class="stage-time"><i class="ti ti-clock"></i>Há '+tenure+' nesta etapa</span></div><i class="ti ti-chevron-right" style="color:var(--muted)"></i></div>';
   });}
   document.getElementById('stageListBody').innerHTML=h;
 }
@@ -982,6 +1608,14 @@ function openPerson(id){
   if(p.inchurchId)h+='<div class="tag" style="margin-bottom:8px">inChurch ID: '+p.inchurchId+'</div>';
   if(p.syncError)h+='<div class="sync-error-message" role="alert"><strong>Detalhe da sincronização:</strong><br>'+excelEscape(p.syncError)+'</div>';
   if(p.pendingSync&&!p.inchurchId)h+=renderInChurchRetryForm(p);
+  if(p.stage==='convertido'){
+    h+='<div class="detail-section decision-date-editor"><h4>Data em que aceitou Jesus</h4><div class="decision-date-field">'+
+      '<input type="date" id="decisionDateInput" min="1900-01-01" max="'+todayDateInputValue()+'" value="'+excelEscape(p.dataAceitouJesus||'')+'" aria-label="Data em que aceitou Jesus">'+
+      '<button class="btn-primary" type="button" onclick="saveAcceptedJesusDate(\''+p.id+'\')">Salvar</button></div>'+
+      '<small>Campo exclusivo para novo convertido. Se a data ainda não foi confirmada, você pode preencher depois.</small></div>';
+  }else if(p.dataAceitouJesus){
+    h+=fld('Aceitou Jesus em',formatDateBR(p.dataAceitouJesus));
+  }
   h+='<div class="person-modal-content">';
   if(p.telefone)h+=fld('WhatsApp',excelEscape(p.telefone));
   if(p.email)h+=fld('E-mail',excelEscape(p.email));
@@ -1057,6 +1691,23 @@ function saveAgente(id){
   showToast('Agente integrante salvo.');
 }
 
+function todayDateInputValue(){
+  var now=new Date();
+  return [now.getFullYear(),String(now.getMonth()+1).padStart(2,'0'),String(now.getDate()).padStart(2,'0')].join('-');
+}
+
+function saveAcceptedJesusDate(id){
+  var person=Store.getPeople().find(function(item){return item.id===id;});
+  var input=document.getElementById('decisionDateInput');
+  if(!person||person.stage!=='convertido'||!input)return;
+  var value=input.value;
+  if(value&&!isValidBirthDate(value)){showToast('Confira a data: ela deve ser válida e não futura.');return;}
+  Store.updatePerson(id,{dataAceitouJesus:value});
+  renderAll();
+  openPerson(id);
+  showToast(value?'Data de conversão salva.':'Data de conversão removida.');
+}
+
 function moveP(id,newStage){
   Store.movePerson(id,newStage);
   closeModal('personModal');
@@ -1111,16 +1762,20 @@ function renderSubFunnel(){
   var h='';
   SUB_STAGES.forEach(function(ss){
     var people=Store.peopleInSubStage(ss.id);
+    var tenure=subStageTenureSummary(people,ss.id);
+    var tenureText=tenure.average===null?'Tempo individual não registrado':'Média '+formatDurationDays(tenure.average)+' · maior '+formatDurationDays(tenure.oldest);
     var ph='';
     if(people.length===0){ph='<p style="font-size:11.5px;color:var(--muted);padding:8px 0">Ninguém aqui.</p>';}
     else{people.forEach(function(p){
+      var elapsed=daysInCurrentSubStage(p);
+      var timeText=elapsed<999999?stageTimeLabel(elapsed):'Tempo nesta etapa não registrado';
       ph+='<div class="subfunnel-person" onclick="openPerson(\''+p.id+'\')">'+avatarHtml(p,28)+
-        '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+daysSince(lastHistoryDate(p))+'</small></div></div>';
+        '<div class="info"><strong>'+(p.nome||'?')+'</strong><small>'+timeText+'</small></div></div>';
     });}
     h+='<div class="subfunnel-col"><div class="subfunnel-col-head">'+
       '<div class="ic"><i class="ti '+ss.icon+'"></i></div>'+
       '<div><h4>'+ss.label+'</h4><span class="count">'+people.length+' pessoas</span>'+
-      '<div class="desc">'+ss.desc+'</div></div></div>'+ph+'</div>';
+      '<div class="desc">'+ss.desc+'</div><span class="duration-summary">'+tenureText+'</span></div></div>'+ph+'</div>';
   });
   document.getElementById('subFunnelGrid').innerHTML=uh+h;
 }
@@ -1150,6 +1805,11 @@ function openNewPersonFromStage(){
   });
   document.getElementById('npEmail').addEventListener('blur',function(){ this.value=this.value.trim().toLowerCase(); });
   openModal('newPersonModal');
+}
+
+function openNewPersonFromDirectory(){
+  newPersonStage='visitante';
+  openNewPersonFromStage();
 }
 
 async function addPersonQuick(){
@@ -1192,6 +1852,8 @@ function saveDeptos(){
   closeModal('apiModal');
   showToast('Departamentos salvos.');
 }
+
+initializePeriodControls();
 
 // Inicialização: carrega do Supabase, depois renderiza
 Store.load().then(function(){

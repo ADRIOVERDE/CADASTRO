@@ -239,6 +239,7 @@ function toDb(p){
     bairro: p.bairro || '',
     idade: p.idade || '',
     data_nascimento: p.dataNascimento || null,
+    data_aceitou_jesus: p.dataAceitouJesus || null,
     estado_civil: p.estadoCivil || '',
     nome_conjuge: p.nomeConjuge || '',
     igreja_anterior: p.igrejaAnterior || '',
@@ -275,6 +276,7 @@ function fromDb(row){
     bairro: row.bairro || '',
     idade: String(row.idade || ''),
     dataNascimento: row.data_nascimento || '',
+    dataAceitouJesus: row.data_aceitou_jesus || '',
     estadoCivil: row.estado_civil || '',
     nomeConjuge: row.nome_conjuge || '',
     igrejaAnterior: row.igreja_anterior || '',
@@ -329,6 +331,7 @@ const Store = {
       bairro: data.bairro || '',
       idade: data.idade || '',
       dataNascimento: data.dataNascimento || '',
+      dataAceitouJesus: stage === 'convertido' ? (data.dataAceitouJesus || '') : '',
       estadoCivil: data.estadoCivil || '',
       nomeConjuge: data.nomeConjuge || '',
       igrejaAnterior: data.igrejaAnterior || '',
@@ -484,6 +487,7 @@ const Store = {
       first_visit_date: new Date().toISOString().split('T')[0]
     };
 
+    if(person.stage === 'convertido' && person.dataAceitouJesus){ body.decision_date = person.dataAceitouJesus; }
     if(person.dataNascimento){ body.birthday = person.dataNascimento; }
     var maritalStatus = inChurchMaritalStatus(person.estadoCivil);
     if(maritalStatus){ body.marital_status = maritalStatus; }
